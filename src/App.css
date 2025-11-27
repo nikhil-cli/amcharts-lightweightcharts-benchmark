@@ -1,0 +1,134 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: #000000;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.nav button {
+  padding: 8px 16px;
+  background: #1a1a1a;
+  color: #fff;
+  border: 1px solid #2a2a2a;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.nav button:hover {
+  background: #2a2a2a;
+}
+
+.nav button.active {
+  background: #0066cc;
+  border-color: #0066cc;
+}
+
+.main {
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Hide TradingView logo */
+#tv-attr-logo {
+  display: none !important;
+}
+
+.help-note {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1000;
+  max-width: 400px;
+  background: #1a1a1a;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.help-note.expanded {
+  top: 50%;
+  left: 50%;
+  right: auto;
+  transform: translate(-50%, -50%);
+  max-width: 700px;
+  font-size: 16px;
+}
+
+.help-note:hover {
+  border-color: #3a3a3a;
+  background: #222;
+}
+
+.help-note-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.help-note-header strong {
+  color: #fff;
+}
+
+.help-note-toggle {
+  font-size: 24px;
+  font-weight: bold;
+  color: #888;
+  line-height: 1;
+  margin-left: 16px;
+}
+
+.help-note.expanded .help-note-toggle {
+  color: #fff;
+}
+
+.help-note-content {
+  padding: 0 20px 20px 20px;
+  border-top: 1px solid #2a2a2a;
+  margin-top: 12px;
+  padding-top: 20px;
+}
+
+.help-note-content p {
+  margin: 0 0 12px 0;
+  line-height: 1.6;
+  color: #ccc;
+  font-size: 16px;
+}
+
+.help-note-content ul {
+  margin: 0;
+  padding-left: 24px;
+  line-height: 1.8;
+  color: #ccc;
+  font-size: 16px;
+}
+
+.help-note-content li {
+  margin-bottom: 8px;
+}
+
+.help-note-content li:last-child {
+  margin-bottom: 0;
+}
+
